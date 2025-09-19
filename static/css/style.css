@@ -1,0 +1,30 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #1d2671, #c33764);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 50px;
+}
+
+a, button {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background: #fff;
+  color: #333;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+form input, form button {
+  margin: 10px 0;
+  padding: 8px;
+  width: 200px;
+  border-radius: 5px;
+  border: none;
+}
